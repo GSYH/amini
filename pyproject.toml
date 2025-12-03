@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "amini-bioinformatics"
+version = "0.1.0"
+description = "DNA sequence analyzer for beginners"
+readme = "README.md"
+license.file = "LICENSE"
+authors = [{ name="Shuoyuan Gao", email="sygao@umich.edu" }]
+dependencies = ["biopython>=1.79"]
+requires-python = ">=3.9"
+
+[project.scripts]
+amini = "amini.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/amini"]

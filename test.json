@@ -1,0 +1,17 @@
+[
+  {
+    "gene": "TP53",
+    "length": 17,
+    "gc_percent": 64.7
+  },
+  {
+    "gene": "BRCA1",
+    "length": 16,
+    "gc_percent": 100.0
+  },
+  {
+    "gene": "ACTB",
+    "length": 16,
+    "gc_percent": 50.0
+  }
+]
